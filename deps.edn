@@ -1,0 +1,68 @@
+{:paths ["resources" "src"]
+ :deps  {org.clojure/clojure                       {:mvn/version "1.12.2"}
+         com.cnuernber/charred                     {:mvn/version "1.037"}
+         dev.data-star.clojure/sdk                 {:mvn/version "1.0.0-RC3"}
+         dev.data-star.clojure/http-kit            {:mvn/version "1.0.0-RC3"}
+         ring/ring-core                            {:mvn/version "1.14.1"}
+         ring/ring-devel                           {:mvn/version "1.14.1"}
+         ring/ring-json                            {:mvn/version "0.5.1"} 
+         ring/ring-jetty-adapter                   {:mvn/version "1.12.2"}
+         datalevin/datalevin                       {:mvn/version "0.9.22"}
+         clj-http/clj-http                         {:mvn/version "3.13.0"}
+         cheshire/cheshire                         {:mvn/version "6.0.0"}
+         weave/core                                {:git/url "https://github.com/nakkaya/weave/"
+                                                    :git/sha "c5111f835a694aba23b9d2891ff2a08b6203d302"}
+         com.wsscode/pathom3                       {:mvn/version "2025.01.16-alpha"}
+         dk.ative/docjure                          {:mvn/version "1.21.0"}
+         com.taoensso/telemere                     {:mvn/version "1.0.1"}
+         io.github.tonsky/clj-reload               {:mvn/version "1.0.0"}
+         dev.weavejester/cljfmt                    {:mvn/version "0.13.1"}
+         funcool/promesa                           {:mvn/version "11.0.678"}
+         tick/tick                                 {:mvn/version "1.0"}
+         clojurewerkz/money                        {:mvn/version "1.10.0"}
+         software.amazon.awssdk/s3                 {:mvn/version "2.31.62"}
+         org.clj-commons/pretty                    {:mvn/version "3.3.2"}
+         com.github.igrishaev/virtuoso             {:mvn/version "0.1.1"}
+         manifold/manifold                         {:mvn/version "0.4.3"}
+         metosin/malli                             {:mvn/version "0.19.1"}
+         crypto-password/crypto-password           {:mvn/version "0.3.0"}
+         funcool/lentes                            {:mvn/version "1.4.0-SNAPSHOT"}
+         meander/epsilon                           {:mvn/version "0.0.650"}
+         clojure.java-time/clojure.java-time       {:mvn/version "1.4.3"}
+         failjure/failjure                         {:mvn/version "2.3.0"}
+         compojure/compojure                       {:mvn/version "1.7.1"}
+         http-kit/http-kit                         {:mvn/version "2.9.0-beta1"}
+         pdfboxing/pdfboxing                       {:mvn/version "0.1.14"}
+         net.sourceforge.tess4j/tess4j             {:mvn/version "5.3.0"}
+         org.clojure/data.csv                      {:mvn/version "1.1.0"}
+         com.cognitect.aws/api                     {:mvn/version "0.8.741"}
+         com.cognitect.aws/endpoints               {:mvn/version "871.2.31.23"}
+         com.cognitect.aws/s3                      {:mvn/version "871.2.31.23"}
+         com.clojure-goes-fast/clj-java-decompiler {:mvn/version "0.3.7"}
+         exoscale/ex                               {:mvn/version "0.4.2"}
+         fi.metosin/signaali                       {:mvn/version "0.1.0"}
+         datastar/expressions                      {:git/url "https://github.com/outskirtslabs/datastar-expressions/"
+                                                    :git/sha "53efc7093be1ba33b331b4a27884be8925d8bdce"}
+         duratom/duratom                           {:mvn/version "0.5.9"}
+         metosin/reitit                            {:mvn/version "0.7.0-alpha8"}}
+ :aliases
+ {
+  :build     {:deps
+              {io.github.clojure/tools.build {:mvn/version "0.10.10"}}
+              :ns-default build}
+  :jvm-base
+  {:jvm-opts ["--add-opens=java.base/java.nio=ALL-UNNAMED"
+              "--enable-native-access=ALL-UNNAMED"
+              "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED"]}
+  :cider-clj {:extra-deps {cider/cider-nrepl             {:mvn/version "0.57.0"}
+                           refactor-nrepl/refactor-nrepl {:mvn/version "3.11.0"}}
+              :main-opts  ["-m" "nrepl.cmdline" "--middleware" "[cider.nrepl/cider-middleware,refactor-nrepl.middleware/wrap-refactor]" "-p" "7000"]}
+
+  :cider-cljs {:extra-deps {org.clojure/clojurescript {:mvn/version "1.10.339"}
+                            cider/cider-nrepl         {:mvn/version "0.52.1"}
+                            cider/piggieback          {:mvn/version "0.6.0"}}
+               :main-opts  ["-m" "nrepl.cmdline" "--middleware"
+                            "[cider.nrepl/cider-middleware,refactor-nrepl.middleware/wrap-refactor,cider.piggieback/wrap-cljs-repl]"]}}}
+
+
+
